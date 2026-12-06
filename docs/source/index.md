@@ -8,7 +8,6 @@ instances of the single-user [Jupyter notebook] server.
 
 (index/distributions)=
 
-## Distributions
 
 JupyterHub can be used in a collaborative environment by both small (0-100 users) and
 large teams (more than 100 users) such as a class of students, corporate data science group
